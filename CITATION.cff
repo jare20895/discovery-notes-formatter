@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: discovery-notes-formatter
+abstract: "Convert rough discovery notes into a clean, structured summary for internal follow-up."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/discovery-notes-formatter
